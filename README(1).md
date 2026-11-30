@@ -76,6 +76,11 @@ El nombre de cada gen sale de `locus_tag`; si existe `gene=`, este lo reemplaza.
 
 - Resumen en consola.
 - Historia clínica completa en `<nombre_del_gff>_reporte_integral.txt`.
+<img width="1065" height="146" alt="TF Grupo08" src="https://github.com/user-attachments/assets/b0482586-840a-4997-b426-5281d6c14bd5" /><img width="600" height="333" alt="TF Grupo08 (1)" src="https://github.com/user-attachments/assets/1c309d1a-5a71-4529-8db5-e32b23ca1cad" />
+
+<img width="537" height="129" alt="TF Grupo08 (2)" src="https://github.com/user-attachments/assets/a83c144e-66dc-4110-b68a-a90f77435d52" /><img width="857" height="156" alt="TF Grupo08 (3)" src="https://github.com/user-attachments/assets/e89bdc45-e029-471e-b08f-8707e58ee785" />
+<img width="491" height="242" alt="TF Grupo08 (4)" src="https://github.com/user-attachments/assets/1f880a0e-3893-4050-b39c-24aa1a5ab6d0" />
+
 
 ---
 
@@ -126,6 +131,8 @@ En consola también muestra las tablas de los tres análisis y los primeros 15 g
 - Los genes se listan en orden de transcripción: en hebra negativa se invierten, así un operón invertido en otra cepa sigue siendo comparable.
 - El script se detiene con error si falta un archivo, si algún archivo no tiene CDS o si no se infiere ningún operón en la referencia.
 - Avisa si hay claves de gen repetidas (parálogos, transposasas), porque esos genes pueden compararse de forma ambigua.
+<img width="1096" height="389" alt="TF Grupo08 (5)" src="https://github.com/user-attachments/assets/ecf74d03-7e2e-4af8-b907-a53ca51b02e3" />
+<img width="876" height="494" alt="TF Grupo08 (6)" src="https://github.com/user-attachments/assets/4ac1400d-3d6d-47da-92fd-d8e57ecb476c" />
 
 ---
 
