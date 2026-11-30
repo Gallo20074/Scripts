@@ -103,6 +103,10 @@ Se crea la carpeta `Farabeuf_resultados_<referencia>/` con:
 | `Genes_Comparados.tsv` | Una fila por gen, con tamaño en cepa y referencia, diferencia en pb y estado |
 
 En consola también muestra las tablas de los tres análisis y los primeros 15 genes cuyo tamaño difiere de la referencia.
+<img width="1096" height="389" alt="TF Grupo08 (5)" src="https://github.com/user-attachments/assets/ecf74d03-7e2e-4af8-b907-a53ca51b02e3" />
+<img width="876" height="494" alt="TF Grupo08 (6)" src="https://github.com/user-attachments/assets/4ac1400d-3d6d-47da-92fd-d8e57ecb476c" />
+<img width="939" height="78" alt="TF Grupo08 (7)" src="https://github.com/user-attachments/assets/a56861c6-cedd-4933-aa4a-2b44cf74e54e" />
+<img width="939" height="322" alt="TF Grupo08 (8)" src="https://github.com/user-attachments/assets/e4b74f76-d56e-4241-8995-1c9bad18b119" />
 
 ### Categorías de operón
 
@@ -131,8 +135,6 @@ En consola también muestra las tablas de los tres análisis y los primeros 15 g
 - Los genes se listan en orden de transcripción: en hebra negativa se invierten, así un operón invertido en otra cepa sigue siendo comparable.
 - El script se detiene con error si falta un archivo, si algún archivo no tiene CDS o si no se infiere ningún operón en la referencia.
 - Avisa si hay claves de gen repetidas (parálogos, transposasas), porque esos genes pueden compararse de forma ambigua.
-<img width="1096" height="389" alt="TF Grupo08 (5)" src="https://github.com/user-attachments/assets/ecf74d03-7e2e-4af8-b907-a53ca51b02e3" />
-<img width="876" height="494" alt="TF Grupo08 (6)" src="https://github.com/user-attachments/assets/4ac1400d-3d6d-47da-92fd-d8e57ecb476c" />
 
 ---
 
